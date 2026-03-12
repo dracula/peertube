@@ -24,9 +24,9 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Create Forgejo Release
-        uses: https://code.forgejo.org/actions/forgejo-release@v2.6.0
-        with:
-          direction: upload
-          tag: ${{ github.ref_name }}
-          title: ${{ github.ref_name }}
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -s -X POST \
+            -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Content-Type: application/json" \
+            -d "{\"tag_name\": \"${{ github.ref_name }}\", \"name\": \"${{ github.ref_name }}\", \"body\": \"Release ${{ github.ref_name }}\"}" \
+            "${{ github.server_url }}/api/v1/repos/${{ github.repository }}/releases"
