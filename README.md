@@ -2,6 +2,8 @@
 
 A dark theme for [PeerTube](https://joinpeertube.org) based on the [Dracula](https://draculatheme.com) color palette.
 
+![PeerTube Dracula Theme](peertube-theme-dracula.png)
+
 ## Dracula Color Palette
 
 The [Dracula specification](https://spec.draculatheme.com) defines a consistent set of colors used across 300+ apps and tools. This theme maps those colors to PeerTube's CSS variable system.
