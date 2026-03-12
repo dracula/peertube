@@ -2,7 +2,7 @@
 
 A dark theme for [PeerTube](https://joinpeertube.org) based on the [Dracula](https://draculatheme.com) color palette.
 
-![PeerTube Dracula Theme](peertube-theme-dracula.png)
+![PeerTube Dracula Theme](https://git.mauve.haus/mauvehed/peertube-dracula-theme/raw/branch/main/peertube-theme-dracula.png)
 
 ## Dracula Color Palette
 
