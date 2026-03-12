@@ -25,7 +25,8 @@ The [Dracula specification](https://spec.draculatheme.com) defines a consistent 
 | Dracula Name | Hex       | PeerTube Variables | Usage |
 |--------------|-----------|-------------------|-------|
 | Purple       | `#BD93F9` | `--primary`, `--support-btn-bg`, `--input-check-active-bg`, `--pt-player-big-play-bg` | Primary actions, buttons, checkboxes, video player |
-| Pink         | `#FF79C6` | `--support-btn-heart-bg` | Support button heart icon |
+| Cyan         | `#8BE9FD` | `--link-color`, form labels, badges | Links, form labels, tag/badge text |
+| Pink         | `#FF79C6` | `--support-btn-heart-bg`, headings | Support button heart icon, h1/h2/h3 headings |
 | Red          | `#DE5735` | `--red`, `--input-danger-bg` | Error states, danger inputs |
 | Green        | `#089108` | `--green` | Success states |
 
@@ -36,8 +37,8 @@ Some PeerTube variables don't map directly to a Dracula palette color but are de
 | Hex       | Derived From        | PeerTube Variables | Usage |
 |-----------|--------------------|--------------------|-------|
 | `#21222C` | Background, darker | `--bg-secondary`, `--menu-bg`, `--pt-player-overlay-secondary-bg` | Sidebar, menu, player overlay |
-| `#343746` | Background, lighter | `--input-bg`, `--textarea-bg` | Input and textarea backgrounds |
-| `#a07de0` | Purple, muted      | `--border-primary`, `--alert-primary-bg`, `--primary-600` | Primary borders, alert backgrounds |
+| `#343746` | Background, lighter | `--input-bg`, `--textarea-bg`, `--alert-primary-bg` | Input/textarea backgrounds, alert backgrounds |
+| `#a07de0` | Purple, muted      | `--border-primary`, `--primary-600` | Primary borders |
 
 ### Gradient Steps
 
@@ -58,6 +59,9 @@ PeerTube auto-generates color gradient steps (e.g. `--primary-450`, `--bg-second
 - **On-primary stays dark across all steps**: Every `--on-primary-*` gradient is pinned to `#282A36` (Dracula Background) so text on purple buttons remains readable at all shades.
 - **Comment gray for placeholders and muted UI**: Dracula's Comment color (`#6272A4`) is used for input placeholders, secondary icons, and scrollbar hover states rather than main interface elements.
 - **Functional red and green use muted values**: `--red` uses `#DE5735` and `--green` uses `#089108` rather than Dracula's brighter `#FF5555`/`#50FA7B` for better readability in PeerTube's functional UI contexts (form validation, status indicators).
+- **Cyan for form labels and badges**: Form labels and tag/badge text use Dracula Cyan (`#8BE9FD`) to visually distinguish them from body text.
+- **Pink for headings**: Section headings (h1-h3) use Dracula Pink (`#FF79C6`) to create clear visual hierarchy against the foreground text.
+- **Badges use Current Line background**: Tags and badges use `#44475A` background with cyan text and Comment (`#6272A4`) borders for a subtle, cohesive look.
 
 ## Installation
 
