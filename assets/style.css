@@ -13,6 +13,9 @@
   --on-primary: #282A36;
   --border-primary: #a07de0;
 
+  /* Secondary accent - cyan, replaces yellow-green in nav/tabs */
+  --secondary: #8BE9FD;
+
   /* Inputs */
   --input-bg: #343746;
   --input-bg-in-secondary: #44475A;
@@ -25,7 +28,7 @@
   /* State colors */
   --red: #FF5555;
   --orange: #FFB86C;
-  --yellow: #F1FA8C;
+  --yellow: #8BE9FD;
   --green: #50FA7B;
   --cyan: #8BE9FD;
   --pink: #FF79C6;
