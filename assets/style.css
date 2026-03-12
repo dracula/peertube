@@ -145,8 +145,12 @@
 
   /* Alerts */
   --alert-primary-fg: #282A36;
-  --alert-primary-bg: #a07de0;
+  --alert-primary-bg: #0081D6;
   --alert-primary-border-color: #BD93F9;
+
+  /* Links */
+  --link-color: #8BE9FD;
+  --link-hover-color: #BD93F9;
 
   /* State colors - Dracula spec Functional palette */
   --red: #DE5735;
