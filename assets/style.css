@@ -1,54 +1,162 @@
 :root {
   --is-dark: 1;
 
-  /* Core backgrounds */
+  /* Core */
   --bg: #282A36;
   --bg-secondary: #21222C;
-
-  /* Foreground */
   --fg: #F8F8F2;
+
+  /* Foreground gradient steps */
+  --fg-500: #F8F8F2;
+  --fg-450: #d8d8cc;
+  --fg-400: #b8b8ac;
+  --fg-350: #98988c;
+  --fg-300: #78786c;
+  --fg-250: #58584c;
+  --fg-200: #48483c;
+  --fg-150: #38382c;
+  --fg-100: #28281c;
+  --fg-50: #18180c;
+
+  /* Background secondary gradient steps */
+  --bg-secondary-600: #191A21;
+  --bg-secondary-550: #1e1f27;
+  --bg-secondary-500: #21222C;
+  --bg-secondary-450: #2a2b36;
+  --bg-secondary-400: #343746;
+  --bg-secondary-350: #3d4052;
+  --bg-secondary-300: #44475A;
+  --bg-secondary-250: #565a70;
+  --bg-secondary-200: #6272A4;
 
   /* Primary - Purple */
   --primary: #BD93F9;
-  --on-primary: #282A36;
-  --border-primary: #a07de0;
+  --primary-700: #7c4fe0;
+  --primary-650: #8f64ec;
+  --primary-600: #a07de0;
+  --primary-550: #ab8bec;
+  --primary-500: #BD93F9;
+  --primary-450: #c9a8fa;
+  --primary-400: #d4bcfb;
+  --primary-350: #dfd0fc;
+  --primary-300: #e9e3fd;
+  --primary-250: #f0ecfe;
+  --primary-200: #f5f1fe;
+  --primary-150: #f8f5ff;
+  --primary-100: #faf8ff;
+  --primary-50: #fdfcff;
 
-  /* Secondary accent - cyan, replaces yellow-green in nav/tabs */
-  --secondary: #8BE9FD;
+  --on-primary: #282A36;
+  --on-primary-700: #282A36;
+  --on-primary-650: #282A36;
+  --on-primary-600: #282A36;
+  --on-primary-550: #282A36;
+  --on-primary-500: #282A36;
+  --on-primary-450: #282A36;
+  --on-primary-400: #282A36;
+  --on-primary-350: #282A36;
+  --on-primary-300: #282A36;
+  --on-primary-250: #282A36;
+  --on-primary-200: #282A36;
+  --on-primary-150: #282A36;
+  --on-primary-100: #282A36;
+  --on-primary-50: #282A36;
+
+  /* Borders */
+  --border-primary: #a07de0;
+  --border-secondary: #44475A;
+
+  /* Header */
+  --header-bg: #282A36;
+  --header-bg-600: #191A21;
+  --header-bg-550: #1e1f27;
+  --header-bg-500: #21222C;
+  --header-bg-450: #2a2b36;
+  --header-bg-400: #343746;
+  --header-bg-350: #3d4052;
+  --header-bg-300: #44475A;
+  --header-bg-250: #565a70;
+  --header-bg-200: #6272A4;
+  --header-fg-500: #F8F8F2;
+  --header-fg-450: #d8d8cc;
+  --header-fg-400: #b8b8ac;
+  --header-fg-350: #98988c;
+  --header-fg-300: #78786c;
+  --header-fg-250: #58584c;
+  --header-fg-200: #48483c;
+  --header-fg-150: #38382c;
+  --header-fg-100: #28281c;
+  --header-fg-50: #18180c;
+
+  /* Menu */
+  --menu-fg: #F8F8F2;
+  --menu-fg-600: #F8F8F2;
+  --menu-fg-550: #dcdcd6;
+  --menu-fg-500: #c0c0ba;
+  --menu-fg-450: #a4a49e;
+  --menu-fg-400: #888882;
+  --menu-fg-350: #6c6c66;
+  --menu-fg-300: #505050;
+  --menu-fg-250: #343434;
+  --menu-fg-200: #181818;
+  --menu-fg-150: #0c0c0c;
+  --menu-fg-100: #060606;
+  --menu-fg-50: #030303;
+  --menu-bg: #21222C;
+  --menu-bg-600: #191A21;
+  --menu-bg-550: #1e1f27;
+  --menu-bg-500: #21222C;
+  --menu-bg-450: #2a2b36;
+  --menu-bg-400: #343746;
+  --menu-bg-350: #3d4052;
+  --menu-bg-300: #44475A;
+  --menu-bg-250: #565a70;
+  --menu-bg-200: #6272A4;
 
   /* Inputs */
+  --input-fg: #F8F8F2;
   --input-bg: #343746;
+  --input-bg-550: #2a2b36;
+  --input-bg-600: #21222C;
   --input-bg-in-secondary: #44475A;
+  --input-bg-in-modal: #343746;
+  --input-danger-fg: #F8F8F2;
+  --input-danger-bg: #DE5735;
+  --input-placeholder-color: #6272A4;
+  --input-border-color: #44475A;
+  --input-check-active-fg: #282A36;
+  --input-check-active-bg: #BD93F9;
+
+  /* Textarea */
+  --textarea-fg: #F8F8F2;
+  --textarea-bg: #343746;
+  --textarea-bg-in-secondary: #44475A;
+  --textarea-bg-in-modal: #343746;
+
+  /* Support button */
+  --support-btn-bg: #BD93F9;
+  --support-btn-fg: #282A36;
+  --support-btn-heart-bg: #FF79C6;
+
+  /* Icons */
+  --secondary-icon-color: #6272A4;
+  --active-icon-color: #F8F8F2;
+  --active-icon-bg: #44475A;
 
   /* Alerts */
   --alert-primary-fg: #282A36;
   --alert-primary-bg: #a07de0;
   --alert-primary-border-color: #BD93F9;
 
-  /* State colors */
-  --red: #FF5555;
-  --orange: #FFB86C;
-  --yellow: #8BE9FD;
-  --green: #50FA7B;
-  --cyan: #8BE9FD;
-  --pink: #FF79C6;
+  /* State colors - Dracula spec Functional palette */
+  --red: #DE5735;
+  --green: #089108;
 
-  /* Functional/state */
-  --color-danger: #FF5555;
-  --color-warning: #FFB86C;
-  --color-success: #50FA7B;
-  --color-info: #0081D6;
-
-  /* Icons */
-  --active-icon-color: #F8F8F2;
-  --active-icon-bg: #44475A;
-
-  /* Borders */
-  --border-color: #44475A;
-
-  /* Links */
-  --link-color: #8BE9FD;
-  --link-hover-color: #BD93F9;
+  /* Player */
+  --pt-player-fg: #F8F8F2;
+  --pt-player-big-play-bg: #BD93F9;
+  --pt-player-overlay-secondary-fg: #F8F8F2;
+  --pt-player-overlay-secondary-bg: #21222C;
 }
 
 /* Scrollbars */
