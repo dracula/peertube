@@ -1,5 +1,8 @@
 # PeerTube Theme: Dracula
 
+[![npm](https://img.shields.io/npm/v/peertube-theme-dracula)](https://www.npmjs.com/package/peertube-theme-dracula)
+[![license](https://img.shields.io/npm/l/peertube-theme-dracula)](LICENSE)
+
 A dark theme for [PeerTube](https://joinpeertube.org) based on the [Dracula](https://draculatheme.com) color palette.
 
 ![PeerTube Dracula Theme](https://git.mauve.haus/mauvehed/peertube-dracula-theme/raw/branch/main/peertube-theme-dracula.png)
