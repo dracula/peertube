@@ -8,41 +8,51 @@ The [Dracula specification](https://spec.draculatheme.com) defines a consistent 
 
 ### Base Colors
 
-| Dracula Name | Hex       | PeerTube Variable    | Usage                                     |
-|--------------|-----------|----------------------|-------------------------------------------|
-| Background   | `#282A36` | `--bg`               | Main page background                      |
-| Current Line | `#44475A` | `--input-bg-in-secondary`, `--active-icon-bg`, `--border-color` | Input fields, active states, borders |
-| Foreground   | `#F8F8F2` | `--fg`               | Body text, active icons                   |
-| Comment      | `#6272A4` | _(scrollbar hover)_  | Subtle interactive elements               |
+| Dracula Name | Hex       | PeerTube Variables | Usage |
+|--------------|-----------|-------------------|-------|
+| Background   | `#282A36` | `--bg`, `--header-bg`, `--on-primary` | Main page background, header, text on primary buttons |
+| Current Line | `#44475A` | `--border-secondary`, `--input-bg-in-secondary`, `--active-icon-bg`, `--input-border-color` | Borders, input fields in secondary areas, active icon backgrounds |
+| Foreground   | `#F8F8F2` | `--fg`, `--menu-fg`, `--input-fg`, `--textarea-fg` | Body text, menu text, input/textarea text |
+| Comment      | `#6272A4` | `--input-placeholder-color`, `--secondary-icon-color`, `--bg-secondary-200` | Placeholder text, muted icons, scrollbar hover |
 
 ### Accent Colors
 
-| Dracula Name | Hex       | PeerTube Variable    | Usage                                     |
-|--------------|-----------|----------------------|-------------------------------------------|
-| Purple       | `#BD93F9` | `--primary`          | Primary actions, buttons, active elements |
-| Cyan         | `#8BE9FD` | `--secondary`, `--link-color`, `--yellow` | Links, nav/tab accents, secondary highlights |
-| Green        | `#50FA7B` | `--green`, `--color-success` | Success states, confirmations       |
-| Orange       | `#FFB86C` | `--orange`, `--color-warning` | Warning states, caution indicators |
-| Red          | `#FF5555` | `--red`, `--color-danger` | Error states, destructive actions      |
-| Pink         | `#FF79C6` | `--pink`             | Available for plugin/component use        |
+| Dracula Name | Hex       | PeerTube Variables | Usage |
+|--------------|-----------|-------------------|-------|
+| Purple       | `#BD93F9` | `--primary`, `--support-btn-bg`, `--input-check-active-bg`, `--pt-player-big-play-bg` | Primary actions, buttons, checkboxes, video player |
+| Pink         | `#FF79C6` | `--support-btn-heart-bg` | Support button heart icon |
+| Red          | `#DE5735` | `--red`, `--input-danger-bg` | Error states, danger inputs |
+| Green        | `#089108` | `--green` | Success states |
 
 ### Derived Colors
 
 Some PeerTube variables don't map directly to a Dracula palette color but are derived from them to maintain visual consistency:
 
-| Hex       | Derived From       | PeerTube Variable           | Usage                          |
-|-----------|--------------------|-----------------------------|--------------------------------|
-| `#21222C` | Background, darker | `--bg-secondary`            | Secondary backgrounds, sidebar |
-| `#343746` | Background, lighter| `--input-bg`                | Input field backgrounds        |
-| `#a07de0` | Purple, muted      | `--border-primary`, `--alert-primary-bg` | Primary borders, alert backgrounds |
+| Hex       | Derived From        | PeerTube Variables | Usage |
+|-----------|--------------------|--------------------|-------|
+| `#21222C` | Background, darker | `--bg-secondary`, `--menu-bg`, `--pt-player-overlay-secondary-bg` | Sidebar, menu, player overlay |
+| `#343746` | Background, lighter | `--input-bg`, `--textarea-bg` | Input and textarea backgrounds |
+| `#a07de0` | Purple, muted      | `--border-primary`, `--alert-primary-bg`, `--primary-600` | Primary borders, alert backgrounds |
+
+### Gradient Steps
+
+PeerTube auto-generates color gradient steps (e.g. `--primary-450`, `--bg-secondary-300`) from base variables. If left to auto-generate, the computed colors clash with the Dracula palette. This theme defines every gradient step explicitly for the following variable families:
+
+- `--fg` (500 through 50)
+- `--bg-secondary` (600 through 200)
+- `--primary` (700 through 50)
+- `--on-primary` (700 through 50)
+- `--header-bg` (600 through 200)
+- `--header-fg` (500 through 50)
+- `--menu-fg` (600 through 50)
+- `--menu-bg` (600 through 200)
 
 ### Design Decisions
 
-- **Purple as primary**: Dracula's purple is the most recognizable color in the palette and serves as the main interactive color for buttons, links, and focus states.
-- **Cyan replaces yellow**: PeerTube uses `--yellow` for nav/tab accents. The original Dracula yellow (`#F1FA8C`) is too bright against dark backgrounds, so cyan (`#8BE9FD`) is used instead for better readability and contrast.
-- **Cyan as secondary accent**: The `--secondary` variable uses cyan to complement purple in navigation and tab elements.
-- **Link hover uses purple**: Links start cyan and transition to purple on hover, creating a cohesive feel between interactive and navigational elements.
-- **Comment gray for subtle UI**: Dracula's Comment color (`#6272A4`) is reserved for low-priority elements like scrollbar hover states, keeping it out of the main interface.
+- **Purple as primary**: Dracula's purple (`#BD93F9`) is the most recognizable color in the palette and serves as the main interactive color for buttons, focus states, and the video player.
+- **On-primary stays dark across all steps**: Every `--on-primary-*` gradient is pinned to `#282A36` (Dracula Background) so text on purple buttons remains readable at all shades.
+- **Comment gray for placeholders and muted UI**: Dracula's Comment color (`#6272A4`) is used for input placeholders, secondary icons, and scrollbar hover states rather than main interface elements.
+- **Functional red and green use muted values**: `--red` uses `#DE5735` and `--green` uses `#089108` rather than Dracula's brighter `#FF5555`/`#50FA7B` for better readability in PeerTube's functional UI contexts (form validation, status indicators).
 
 ## Installation
 
