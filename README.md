@@ -1,5 +1,6 @@
 # PeerTube Theme: Dracula
 
+[![CI](https://git.mauve.haus/mauvehed/peertube-dracula-theme/workflows/ci.yml/badge.svg)](https://git.mauve.haus/mauvehed/peertube-dracula-theme/actions)
 [![npm](https://img.shields.io/npm/v/peertube-theme-dracula)](https://www.npmjs.com/package/peertube-theme-dracula)
 [![license](https://img.shields.io/npm/l/peertube-theme-dracula)](LICENSE)
 

@@ -67,3 +67,60 @@ jobs:
             }
             console.log('All CSS files exist:', pkg.css.join(', '));
           "
+
+      - name: Check package size
+        run: |
+          OUTPUT=$(npm pack --dry-run 2>&1)
+          echo "$OUTPUT"
+          SIZE=$(echo "$OUTPUT" | grep 'unpacked size' | grep -oP '[\d.]+\s*[kKmM]?B' | tail -1)
+          node -e "
+            const raw = '$SIZE';
+            const match = raw.match(/([\d.]+)\s*([kKmM]?B)/);
+            if (!match) { console.error('Could not parse size:', raw); process.exit(1); }
+            const num = parseFloat(match[1]);
+            const unit = match[2].toLowerCase();
+            const bytes = unit === 'kb' ? num * 1024 : unit === 'mb' ? num * 1024 * 1024 : num;
+            const maxBytes = 50 * 1024;
+            if (bytes > maxBytes) {
+              console.error('ERROR: Package size ' + raw + ' exceeds 50KB limit');
+              process.exit(1);
+            }
+            console.log('Package size OK: ' + raw + ' (limit: 50KB)');
+          "
+
+      - name: Check PeerTube variable compatibility
+        run: |
+          curl -sf https://raw.githubusercontent.com/Chocobozzz/PeerTube/develop/client/src/sass/include/_variables.scss -o /tmp/peertube-variables.scss
+          node -e "
+            const fs = require('fs');
+            const scss = fs.readFileSync('/tmp/peertube-variables.scss', 'utf8');
+            const css = fs.readFileSync('assets/style.css', 'utf8');
+
+            // Extract :root block from theme CSS
+            const rootMatch = css.match(/:root\s*\{([^}]+)\}/s);
+            if (!rootMatch) { console.error('No :root block found'); process.exit(1); }
+
+            // Get all --var-name from :root
+            const themeVars = [...rootMatch[1].matchAll(/--([a-z][a-z0-9-]*)/g)].map(m => m[1]);
+            const uniqueThemeVars = [...new Set(themeVars)];
+
+            // Get all variable references from PeerTube SCSS
+            const ptVars = [...scss.matchAll(/--([a-z][a-z0-9-]*)/g)].map(m => m[1]);
+            const ptVarSet = new Set(ptVars);
+
+            // Known exceptions
+            const gradientStep = /^.+-\d+$/;
+            const allowlist = new Set(['is-dark']);
+
+            const unknown = uniqueThemeVars.filter(v =>
+              !ptVarSet.has(v) && !allowlist.has(v) && !gradientStep.test(v)
+            );
+
+            if (unknown.length > 0) {
+              console.warn('WARNING: Theme variables not found in PeerTube source:');
+              unknown.forEach(v => console.warn('  --' + v));
+              console.warn('These may be removed/renamed in PeerTube. Verify manually.');
+            } else {
+              console.log('All theme variables found in PeerTube source (or are known exceptions)');
+            }
+          "
