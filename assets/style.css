@@ -1,0 +1,63 @@
+:root {
+  --is-dark: 1;
+
+  /* Core backgrounds */
+  --bg: #282A36;
+  --bg-secondary: #21222C;
+
+  /* Foreground */
+  --fg: #F8F8F2;
+
+  /* Primary - Purple */
+  --primary: #BD93F9;
+  --on-primary: #282A36;
+  --border-primary: #a07de0;
+
+  /* Inputs */
+  --input-bg: #343746;
+  --input-bg-in-secondary: #44475A;
+
+  /* Alerts */
+  --alert-primary-fg: #282A36;
+  --alert-primary-bg: #a07de0;
+  --alert-primary-border-color: #BD93F9;
+
+  /* State colors */
+  --red: #FF5555;
+  --orange: #FFB86C;
+  --yellow: #F1FA8C;
+  --green: #50FA7B;
+  --cyan: #8BE9FD;
+  --pink: #FF79C6;
+
+  /* Functional/state */
+  --color-danger: #FF5555;
+  --color-warning: #FFB86C;
+  --color-success: #50FA7B;
+  --color-info: #0081D6;
+
+  /* Icons */
+  --active-icon-color: #F8F8F2;
+  --active-icon-bg: #44475A;
+
+  /* Borders */
+  --border-color: #44475A;
+
+  /* Links */
+  --link-color: #8BE9FD;
+  --link-hover-color: #BD93F9;
+}
+
+/* Scrollbars */
+body#custom-css ::-webkit-scrollbar {
+  background-color: #21222C;
+}
+
+body#custom-css ::-webkit-scrollbar-thumb {
+  background-color: #44475A;
+  border-radius: 4px;
+}
+
+body#custom-css ::-webkit-scrollbar-thumb:hover {
+  background-color: #6272A4;
+}

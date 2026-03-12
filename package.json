@@ -1,0 +1,22 @@
+{
+  "name": "peertube-theme-dracula",
+  "version": "0.0.1",
+  "description": "Dracula Classic dark theme for PeerTube",
+  "keywords": [
+    "peertube",
+    "theme"
+  ],
+  "engine": {
+    "peertube": ">=6.0.0"
+  },
+  "homepage": "https://git.mauve.haus/mauvehed/peertube-dracula-theme",
+  "author": "mauvehed",
+  "bugs": "https://git.mauve.haus/mauvehed/peertube-dracula-theme/issues",
+  "license": "MIT",
+  "staticDirs": {},
+  "css": [
+    "assets/style.css"
+  ],
+  "clientScripts": [],
+  "translations": {}
+}
