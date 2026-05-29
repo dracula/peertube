@@ -2,12 +2,12 @@
   --is-dark: 1;
 
   /* Core */
-  --bg: #282A36;
-  --bg-secondary: #21222C;
-  --fg: #F8F8F2;
+  --bg: #282a36;
+  --bg-secondary: #21222c;
+  --fg: #f8f8f2;
 
   /* Foreground gradient steps */
-  --fg-500: #F8F8F2;
+  --fg-500: #f8f8f2;
   --fg-450: #d8d8cc;
   --fg-400: #b8b8ac;
   --fg-350: #98988c;
@@ -19,23 +19,23 @@
   --fg-50: #18180c;
 
   /* Background secondary gradient steps */
-  --bg-secondary-600: #191A21;
+  --bg-secondary-600: #191a21;
   --bg-secondary-550: #1e1f27;
-  --bg-secondary-500: #21222C;
+  --bg-secondary-500: #21222c;
   --bg-secondary-450: #2a2b36;
   --bg-secondary-400: #343746;
   --bg-secondary-350: #3d4052;
-  --bg-secondary-300: #44475A;
+  --bg-secondary-300: #44475a;
   --bg-secondary-250: #565a70;
-  --bg-secondary-200: #6272A4;
+  --bg-secondary-200: #6272a4;
 
   /* Primary - Purple */
-  --primary: #BD93F9;
+  --primary: #bd93f9;
   --primary-700: #7c4fe0;
   --primary-650: #8f64ec;
   --primary-600: #a07de0;
   --primary-550: #ab8bec;
-  --primary-500: #BD93F9;
+  --primary-500: #bd93f9;
   --primary-450: #c9a8fa;
   --primary-400: #d4bcfb;
   --primary-350: #dfd0fc;
@@ -46,38 +46,38 @@
   --primary-100: #faf8ff;
   --primary-50: #fdfcff;
 
-  --on-primary: #282A36;
-  --on-primary-700: #282A36;
-  --on-primary-650: #282A36;
-  --on-primary-600: #282A36;
-  --on-primary-550: #282A36;
-  --on-primary-500: #282A36;
-  --on-primary-450: #282A36;
-  --on-primary-400: #282A36;
-  --on-primary-350: #282A36;
-  --on-primary-300: #282A36;
-  --on-primary-250: #282A36;
-  --on-primary-200: #282A36;
-  --on-primary-150: #282A36;
-  --on-primary-100: #282A36;
-  --on-primary-50: #282A36;
+  --on-primary: #282a36;
+  --on-primary-700: #282a36;
+  --on-primary-650: #282a36;
+  --on-primary-600: #282a36;
+  --on-primary-550: #282a36;
+  --on-primary-500: #282a36;
+  --on-primary-450: #282a36;
+  --on-primary-400: #282a36;
+  --on-primary-350: #282a36;
+  --on-primary-300: #282a36;
+  --on-primary-250: #282a36;
+  --on-primary-200: #282a36;
+  --on-primary-150: #282a36;
+  --on-primary-100: #282a36;
+  --on-primary-50: #282a36;
 
   /* Borders */
   --border-primary: #a07de0;
-  --border-secondary: #44475A;
+  --border-secondary: #44475a;
 
   /* Header */
-  --header-bg: #282A36;
-  --header-bg-600: #191A21;
+  --header-bg: #282a36;
+  --header-bg-600: #191a21;
   --header-bg-550: #1e1f27;
-  --header-bg-500: #21222C;
+  --header-bg-500: #21222c;
   --header-bg-450: #2a2b36;
   --header-bg-400: #343746;
   --header-bg-350: #3d4052;
-  --header-bg-300: #44475A;
+  --header-bg-300: #44475a;
   --header-bg-250: #565a70;
-  --header-bg-200: #6272A4;
-  --header-fg-500: #F8F8F2;
+  --header-bg-200: #6272a4;
+  --header-fg-500: #f8f8f2;
   --header-fg-450: #d8d8cc;
   --header-fg-400: #b8b8ac;
   --header-fg-350: #98988c;
@@ -89,8 +89,8 @@
   --header-fg-50: #18180c;
 
   /* Menu */
-  --menu-fg: #F8F8F2;
-  --menu-fg-600: #F8F8F2;
+  --menu-fg: #f8f8f2;
+  --menu-fg-600: #f8f8f2;
   --menu-fg-550: #dcdcd6;
   --menu-fg-500: #c0c0ba;
   --menu-fg-450: #a4a49e;
@@ -102,99 +102,99 @@
   --menu-fg-150: #0c0c0c;
   --menu-fg-100: #060606;
   --menu-fg-50: #030303;
-  --menu-bg: #21222C;
-  --menu-bg-600: #191A21;
+  --menu-bg: #21222c;
+  --menu-bg-600: #191a21;
   --menu-bg-550: #1e1f27;
-  --menu-bg-500: #21222C;
+  --menu-bg-500: #21222c;
   --menu-bg-450: #2a2b36;
   --menu-bg-400: #343746;
   --menu-bg-350: #3d4052;
-  --menu-bg-300: #44475A;
+  --menu-bg-300: #44475a;
   --menu-bg-250: #565a70;
-  --menu-bg-200: #6272A4;
+  --menu-bg-200: #6272a4;
 
   /* Inputs */
-  --input-fg: #F8F8F2;
+  --input-fg: #f8f8f2;
   --input-bg: #343746;
   --input-bg-550: #2a2b36;
-  --input-bg-600: #21222C;
-  --input-bg-in-secondary: #44475A;
+  --input-bg-600: #21222c;
+  --input-bg-in-secondary: #44475a;
   --input-bg-in-modal: #343746;
-  --input-danger-fg: #F8F8F2;
-  --input-danger-bg: #DE5735;
-  --input-placeholder-color: #6272A4;
-  --input-border-color: #44475A;
-  --input-check-active-fg: #282A36;
-  --input-check-active-bg: #BD93F9;
+  --input-danger-fg: #f8f8f2;
+  --input-danger-bg: #de5735;
+  --input-placeholder-color: #6272a4;
+  --input-border-color: #44475a;
+  --input-check-active-fg: #282a36;
+  --input-check-active-bg: #bd93f9;
 
   /* Textarea */
-  --textarea-fg: #F8F8F2;
+  --textarea-fg: #f8f8f2;
   --textarea-bg: #343746;
-  --textarea-bg-in-secondary: #44475A;
+  --textarea-bg-in-secondary: #44475a;
   --textarea-bg-in-modal: #343746;
 
   /* Support button */
-  --support-btn-bg: #BD93F9;
-  --support-btn-fg: #282A36;
-  --support-btn-heart-bg: #FF79C6;
+  --support-btn-bg: #bd93f9;
+  --support-btn-fg: #282a36;
+  --support-btn-heart-bg: #ff79c6;
 
   /* Icons */
-  --secondary-icon-color: #6272A4;
-  --active-icon-color: #F8F8F2;
-  --active-icon-bg: #44475A;
+  --secondary-icon-color: #6272a4;
+  --active-icon-color: #f8f8f2;
+  --active-icon-bg: #44475a;
 
   /* Alerts */
-  --alert-primary-fg: #F8F8F2;
+  --alert-primary-fg: #f8f8f2;
   --alert-primary-bg: #343746;
-  --alert-primary-border-color: #BD93F9;
+  --alert-primary-border-color: #bd93f9;
 
   /* Links */
-  --link-color: #8BE9FD;
-  --link-hover-color: #BD93F9;
+  --link-color: #8be9fd;
+  --link-hover-color: #bd93f9;
 
   /* State colors - Dracula spec Functional palette */
-  --red: #DE5735;
+  --red: #de5735;
   --green: #089108;
 
   /* Player */
-  --pt-player-fg: #F8F8F2;
-  --pt-player-big-play-bg: #BD93F9;
-  --pt-player-overlay-secondary-fg: #F8F8F2;
-  --pt-player-overlay-secondary-bg: #21222C;
+  --pt-player-fg: #f8f8f2;
+  --pt-player-big-play-bg: #bd93f9;
+  --pt-player-overlay-secondary-fg: #f8f8f2;
+  --pt-player-overlay-secondary-bg: #21222c;
 }
 
 /* Scrollbars */
 body#custom-css ::-webkit-scrollbar {
-  background-color: #21222C;
+  background-color: #21222c;
 }
 
 body#custom-css ::-webkit-scrollbar-thumb {
-  background-color: #44475A;
+  background-color: #44475a;
   border-radius: 4px;
 }
 
 body#custom-css ::-webkit-scrollbar-thumb:hover {
-  background-color: #6272A4;
+  background-color: #6272a4;
 }
 
 /* Form labels - cyan */
 body#custom-css label,
 body#custom-css .label-wrapper label {
-  color: #8BE9FD;
+  color: #8be9fd;
 }
 
 /* Section/page headings - pink */
 body#custom-css h1,
 body#custom-css h2,
 body#custom-css h3 {
-  color: #FF79C6;
+  color: #ff79c6;
 }
 
 /* Tags and badges */
 body#custom-css .badge,
 body#custom-css my-video-category,
 body#custom-css .video-tag {
-  background-color: #44475A;
-  color: #8BE9FD;
-  border-color: #6272A4;
+  background-color: #44475a;
+  color: #8be9fd;
+  border-color: #6272a4;
 }
